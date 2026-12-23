@@ -1,19 +1,19 @@
 {
-    "version": "0.8.0",
+    "version": "0.8.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dshakes/halos/releases/download/v0.8.0/halo_0.8.0_windows_amd64.zip",
+            "url": "https://github.com/dshakes/halos/releases/download/v0.8.1/halo_0.8.1_windows_amd64.zip",
             "bin": [
                 "halo.exe"
             ],
-            "hash": "07972bc5cd9176619fe5d03a5a9e2fa7d9576584a2684173135ca1cdadc08d1b"
+            "hash": "a852aac6c0f680ab6405758c317b89a34147674eef33b232c85fef2bef2dd8ee"
         },
         "arm64": {
-            "url": "https://github.com/dshakes/halos/releases/download/v0.8.0/halo_0.8.0_windows_arm64.zip",
+            "url": "https://github.com/dshakes/halos/releases/download/v0.8.1/halo_0.8.1_windows_arm64.zip",
             "bin": [
                 "halo.exe"
             ],
-            "hash": "64c4a280ee141c6f10171a342828231e4d300ecd9728a4e5a4839ee8cdc218ea"
+            "hash": "0a42125357b6f4dc15bb75a8a822f636670f13caaf8418f35e5e6dcf09e117cd"
         }
     },
     "homepage": "https://dshakes.github.io/halos",
